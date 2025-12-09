@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume -JOHN CRIS ARISTA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        /* Added profile picture styling */
+        .profile-picture {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .profile-info {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .profile-info h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .profile-info p {
+            font-size: 1.1rem;
+            margin: 5px 0;
+            opacity: 0.95;
+        }
+
+        .download-section {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .download-btn {
+            padding: 12px 28px;
+            border: 2px solid white;
+            background: transparent;
+            color: white;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .download-btn:hover {
+            background: white;
+            color: #667eea;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .download-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            display: inline-block;
+        }
+
+        .section-content {
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .info-item {
+            font-size: 0.95rem;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        ul {
+            list-style-position: inside;
+            margin-top: 10px;
+        }
+
+        li {
+            margin: 8px 0;
+            color: #555;
+        }
+
+        .education-item {
+            margin-bottom: 20px;
+        }
+
+        .education-item strong {
+            color: #667eea;
+            font-size: 1.05rem;
+        }
+
+        .education-item p {
+            margin: 5px 0;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .header-section {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+            }
+
+            .profile-picture {
+                width: 100px;
+                height: 100px;
+            }
+
+            .profile-info h1 {
+                font-size: 2rem;
+            }
+
+            .download-section {
+                justify-content: center;
+                width: 100%;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header with Download -->
+    <div class="header-section">
+        <!-- Added profile picture image -->
+        <img src="c:\Users\Lenovo\OneDrive\图片\JC\2d3ba32a-57f3-42b7-bbfd-f357af08c84d.jpg" alt="John Cris Arista" class="profile-picture">
+        
+        <div class="profile-info">
+            <h1>JOHN CRIS ARISTA</h1>
+            <p>📍 Ayusan Sur Vigan City,Ilocos Sur</p>
+            <p>📞 09294147984| 📧 johncrisarista02@gmail.com</p>
+        </div>
+
+        <div class="download-section">
+            <button class="download-btn" onclick="downloadPDF()">
+                <svg fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+                PDF
+            </button>
+            <button class="download-btn" onclick="downloadTXT()">
+                <svg fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                </svg>
+                TXT
+            </button>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <div class="section">
+            <h2 class="section-title">CAREER OBJECTIVES</h2>
+            <div class="section-content">
+                <p>Seeking a web development role to create user-friendly websites and improve online experiences.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">PERSONAL BACKGROUND</h2>
+            <div class="section-content">
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Date of Birth:</span> September 13, 2005
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Place of Birth:</span>Apatot San Esteban Ilocos Sur
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Civil Status:</span> Single
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Citizenship:</span> Filipino
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Height:</span>5'9 cm
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Weight:</span> 75 kg
+                    </div>
+                </div>
+                <p style="margin-top: 15px;"><span class="info-label">Father:</span> Reggie Arista</p>
+                <p><span class="info-label">Mother:</span> Lorwela Arista</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">EDUCATIONAL BACKGROUND</h2>
+            <div class="section-content">
+                <div class="education-item">
+                    <strong>Primary: Ayusan Paoa Elemmentary School</strong>
+                    <p>Paoa,Vigan City , Ilocos Sur (2010–2017)</p>
+                </div>
+                <div class="education-item">
+                    <strong>Secondary: Ilocos Sur National High School</strong>
+                    <p>Gomez st, Vigan CItya, Ilocos Sur (2017–2023)</p>
+                </div>
+                <div class="education-item">
+                    <strong>Tertiary: Ilocos Sur Community College</strong>
+                    <p>Bantay, Ilocos Sur (2023–2027)</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">PROFESSIONAL STRENGTHS</h2>
+            <div class="section-content">
+                <ul>
+                    <li>Ability to learn new technologies and adapt to changing environments</li>
+                    <li>Ensuring accuracy and precision in coding, testing, and documentation</li>
+                    <li>Fast learner and very willing to persevere and learn new ideas</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function downloadTXT() {
+        const text = `
+JOHN CRIS ARISTA
+📍 Ayusan Sur,Vigan City,Ilocos Sur
+📞 09294147984| 📧 johncrisarista02@gmail.com
+
+═════════════════════════════════════════
+
+CAREER OBJECTIVES
+Seeking a web development role to create user-friendly websites and improve online experiences.
+
+═════════════════════════════════════════
+
+PERSONAL BACKGROUND
+Date of Birth: September 13, 2005
+Place of Birth: apatot San Esteban Ilocos SUR
+Civil Status: Single
+Citizenship: Filipino
+Religion: Roman Catholic
+Height: 5'9 cm
+Weight: 75 kg
+Father: Reggie Arista
+Mother:  lorwela Arista
+
+═════════════════════════════════════════
+
+EDUCATIONAL BACKGROUND
+Primary:  Ayusan Paoa Elemmentary School
+Lungog, Paoa,Vigan City , Ilocos Sur (2010–2017)
+
+Secondary:  Ilocos Sur National High School
+Paratong, Gomez st, Vigan CItya, Ilocos Sur (2017–2023
+
+Tertiary: Ilocos Sur Community College
+Bantay, Ilocos Sur (2023–2027)
+
+═════════════════════════════════════════
+
+PROFESSIONAL STRENGTHS
+• Ability to learn new technologies and adapt to changing environments
+• Ensuring accuracy and precision in coding, testing, and documentation
+• Fast learner and very willing to persevere and learn new ideas
+
+═════════════════════════════════════════
+`;
+        
+        const blob = new Blob([text], { type: "text/plain" });
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = "John Cris_Arista_Resume.txt";
+        link.click();
+        URL.revokeObjectURL(link.href);
+    }
+
+    function downloadPDF() {
+        alert("PDF download requires a library like jsPDF. For now, you can:\n1. Print to PDF (Ctrl+P or Cmd+P)\n2. Or use the TXT download option");
+    }
+</script>
+
+</body>
+</html>
